@@ -1,0 +1,9 @@
+opencv-contrib-python>=4.7   # contrib build required for cv2.aruco
+numpy>=1.23
+imutils>=0.5.4
+qrcode[pil]>=7.4
+pandas>=1.5
+matplotlib>=3.6
+streamlit>=1.28
+PyYAML>=6.0
+pytest>=7.4
